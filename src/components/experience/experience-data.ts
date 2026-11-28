@@ -54,14 +54,6 @@ export const professionalExperience: ProfessionalExperienceItem[] = [
 
 export const education: EducationItem[] = [
   {
-    date: 'Octubre 2026 - En curso',
-    title: 'FP Desarrollo de Aplicaciones Web (DAW)',
-    organization: 'IES Maestre de Calatrava',
-    logo: maestreLogo,
-    logoAlt: 'Logo del IES Maestre de Calatrava',
-    accent: '#bb243d',
-  },
-  {
     date: 'Septiembre 2022 - Febrero 2023',
     title: 'Bootcamp Full Stack Web Developer',
     organization: 'Escuela SocraTech',
