@@ -1,21 +1,21 @@
 ---
-import { Image } from 'astro:assets';
+import { Image } from "astro:assets";
 
-import Container from '../shared/Container.astro';
-import Badge from '../shared/Badge.astro';
-import IconPill from './IconPill.astro';
-import Indicator from './Indicator.astro';
-import GitHubIcon from '@/assets/icons/GitHubIcon.svg';
-import LinkedinIcon from '@/assets/icons/LinkedinIcon.svg';
-import GmailIcon from '@/assets/icons/GmailIcon.svg';
-import profileImg from '@/assets/images/perfil-linkedin.webp';
+import Container from "../shared/Container.astro";
+import Badge from "../shared/Badge.astro";
+import IconPill from "./IconPill.astro";
+import Indicator from "./Indicator.astro";
+import GitHubIcon from "@/assets/icons/GitHubIcon.svg";
+import LinkedinIcon from "@/assets/icons/LinkedinIcon.svg";
+import GmailIcon from "@/assets/icons/GmailIcon.svg";
+import profileImg from "@/assets/images/perfil-linkedin.webp";
 ---
 
 <section id="start" class="py-10 sm:mbs-16 sm:py-20">
   <Container>
     <div class="flex flex-col items-center gap-6 sm:flex-row sm:gap-0">
       <div class="space-y-6 sm:w-[65%]">
-        <Badge>Frontend / Full Stack</Badge>
+        <Badge>Desarrollador Frontend / Full Stack</Badge>
         <h1 class="typing-title text-4xl font-black md:text-6xl">
           Sergio Jiménez
         </h1>
@@ -66,9 +66,7 @@ import profileImg from '@/assets/images/perfil-linkedin.webp';
           </IconPill>
         </nav>
       </div>
-      <div
-        class="relative isolate flex justify-center sm:w-[35%] sm:justify-end"
-      >
+      <div class="relative isolate flex justify-center sm:w-[35%] sm:justify-end">
         <span
           aria-hidden="true"
           class="bg-primary-soft absolute inset-1/2 -z-10 aspect-square w-[85%] -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
