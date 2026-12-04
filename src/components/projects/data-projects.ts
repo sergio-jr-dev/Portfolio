@@ -6,6 +6,8 @@ import codeQuizDetailImage from '@/assets/images/projects/code-quiz-detail.webp'
 import codeQuizImage from '@/assets/images/projects/code-quiz.webp';
 import flipifriendsImage from '@/assets/images/projects/flipi-friends.webp';
 import flipifriendsDetailImage from '@/assets/images/projects/flipifriends-detail.webp';
+import sjrBaselineDetailImage from '@/assets/images/projects/sjr-baseline-detail.webp';
+import sjrBaselineImage from '@/assets/images/projects/sjr-baseline.webp';
 import temariosDetailImage from '@/assets/images/projects/temarios-detail.webp';
 import temariosImage from '@/assets/images/projects/temarios.webp';
 
@@ -32,9 +34,22 @@ export const projects: Project[] = [
     image: baselinelabImage,
     detailImage: baselinelabDetailImage,
     category: 'Laboratorio frontend',
-    highlight: '68 labs interactivos',
+    highlight: '90 labs interactivos',
     accent: '#ff8a00',
     accentAlt: '#00d9c8',
+  },
+  {
+    title: 'sjr-baseline',
+    description:
+      'Web Component para mostrar el estado Baseline de funcionalidades de CSS, HTML y JavaScript con datos de WebStatus.dev. Disponible en JavaScript nativo y en Lit, con una tarjeta que indica las versiones compatibles de cada navegador.',
+    link: 'https://sjr-baseline.vercel.app/',
+    tags: ['Web Components', 'JavaScript', 'Astro'],
+    image: sjrBaselineImage,
+    detailImage: sjrBaselineDetailImage,
+    category: 'Biblioteca frontend',
+    highlight: '3 variantes visuales',
+    accent: '#5884bd',
+    accentAlt: '#5fbc91',
   },
   {
     title: 'Code Quiz',
